@@ -1,0 +1,31 @@
+
+* {
+    font-family: sans-serif;
+}
+
+body {
+    min-height: 100%;
+    max-width: 1000px;
+}
+
+h1, a, .btm-nav {
+    color: tomato;
+}
+
+img {
+    width: 100%;
+}
+
+.tp-nav, .copyright {
+    color: lightgrey
+}
+
+article::first-letter {
+    color: lightgray;
+    float: left;
+    font-size: 3.5rem;
+    line-height: 1;
+    padding-right: 8px;
+    padding-top: 4px;
+    font-weight: bold;
+}
